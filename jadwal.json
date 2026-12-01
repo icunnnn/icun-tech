@@ -4,10 +4,6 @@
   "ruang": "Aula Ibnu Sina, Lt. 7, Gedung B",
   "sumber": "https://docs.google.com/document/d/e/2PACX-1vRKAk68agqoX2OTSK2-XvxVEWf4ZDDq7W8zm8vvzhGb1W1DGjLsUGjI6eFQYaHl3dbLtyU3D9PezHBA/pub",
   "peringatan": [
-   "Tanggal tidak cocok dengan nama hari, dilewati: SENIN, 29 DESEMBER 2025",
-   "Tanggal tidak cocok dengan nama hari, dilewati: SELASA, 30 DESEMBER 2025",
-   "Tanggal tidak cocok dengan nama hari, dilewati: RABU, 31 DESEMBER 2025",
-   "Tanggal tidak cocok dengan nama hari, dilewati: KAMIS, 01 JANUARI 2026 (LIBUR TAHUN BARU)",
    "Tanggal tidak cocok dengan nama hari, dilewati: JUMAT, 02 JANUARI 2026",
    "Tanggal tidak cocok dengan nama hari, dilewati: SABTU, 03 JANUARI 2026",
    "Tanggal tidak cocok dengan nama hari, dilewati: SENIN, 05 JANUARI 2026",
@@ -23,9 +19,13 @@
    "Tanggal tidak cocok dengan nama hari, dilewati: JUMAT, 16 JANUARI 2026 (LIBUR ISRA MI’RAJ)",
    "Tanggal tidak cocok dengan nama hari, dilewati: SABTU, 17 JANUARI 2026",
    "Tanggal tidak cocok dengan nama hari, dilewati: SENIN, 19 JANUARI 2026",
-   "Tanggal tidak cocok dengan nama hari, dilewati: SELASA, 20 JANUARI 2026"
+   "Tanggal tidak cocok dengan nama hari, dilewati: SELASA, 20 JANUARI 2026",
+   "Tanggal tidak cocok dengan nama hari, dilewati: RABU, 21 JANUARI 2026",
+   "Tanggal tidak cocok dengan nama hari, dilewati: KAMIS, 22 JANUARI 2026",
+   "Tanggal tidak cocok dengan nama hari, dilewati: JUMAT, 23 JANUARI 2026",
+   "Tanggal tidak cocok dengan nama hari, dilewati: SABTU, 24 JANUARI 2026"
   ],
-  "diperbarui": "2026-11-25T08:49:12+00:00"
+  "diperbarui": "2026-12-01T16:48:30+00:00"
  },
  "hari": [
   {
@@ -1207,6 +1207,38 @@
    ]
   },
   {
+   "tanggal": "2026-12-02",
+   "hari": "Rabu",
+   "catatan": "",
+   "forum": [],
+   "sesi": [
+    {
+     "judul": "Advance TOEFL",
+     "dosen": "Dr. Bambang Panca Syahputra, M.Hum",
+     "status": "",
+     "jenis": "kuliah",
+     "mulai": "10:00",
+     "selesai": "11:00"
+    }
+   ]
+  },
+  {
+   "tanggal": "2026-12-03",
+   "hari": "Kamis",
+   "catatan": "",
+   "forum": [],
+   "sesi": [
+    {
+     "judul": "Health Management & Profesionalism: Health financing & health Insurance",
+     "dosen": "dr. Royyan Ashri, MKM",
+     "status": "ganti",
+     "jenis": "kuliah",
+     "mulai": "10:00",
+     "selesai": "11:00"
+    }
+   ]
+  },
+  {
    "tanggal": "2026-12-05",
    "hari": "Sabtu",
    "catatan": "",
@@ -1241,7 +1273,24 @@
    "hari": "Rabu",
    "catatan": "",
    "forum": [],
-   "sesi": []
+   "sesi": [
+    {
+     "judul": "Advance TOEFL",
+     "dosen": "Dr. Bambang Panca Syahputra, M.Hum",
+     "status": "",
+     "jenis": "kuliah",
+     "mulai": "10:00",
+     "selesai": "11:00"
+    },
+    {
+     "judul": "Health Management & Profesionalism: Health financing & health Insurance",
+     "dosen": "dr. Amelia Eka, M.Gizi",
+     "status": "",
+     "jenis": "kuliah",
+     "mulai": "14:30",
+     "selesai": "15:30"
+    }
+   ]
   },
   {
    "tanggal": "2026-12-10",
@@ -1292,7 +1341,16 @@
    "hari": "Rabu",
    "catatan": "",
    "forum": [],
-   "sesi": []
+   "sesi": [
+    {
+     "judul": "Advance TOEFL",
+     "dosen": "Dr. Bambang Panca Syahputra, M.Hum",
+     "status": "",
+     "jenis": "kuliah",
+     "mulai": "10:00",
+     "selesai": "11:00"
+    }
+   ]
   },
   {
    "tanggal": "2026-12-17",
@@ -1334,7 +1392,24 @@
    "hari": "Rabu",
    "catatan": "",
    "forum": [],
-   "sesi": []
+   "sesi": [
+    {
+     "judul": "Advance TOEFL",
+     "dosen": "Dr. Bambang Panca Syahputra, M.Hum",
+     "status": "",
+     "jenis": "kuliah",
+     "mulai": "10:00",
+     "selesai": "11:00"
+    },
+    {
+     "judul": "Health Management & Profesionalism: Health financing & health Insurance",
+     "dosen": "dr. Amelia Eka, M.Gizi",
+     "status": "",
+     "jenis": "kuliah",
+     "mulai": "14:30",
+     "selesai": "15:30"
+    }
+   ]
   },
   {
    "tanggal": "2026-12-24",
@@ -1376,7 +1451,24 @@
    "hari": "Rabu",
    "catatan": "",
    "forum": [],
-   "sesi": []
+   "sesi": [
+    {
+     "judul": "Advance TOEFL",
+     "dosen": "Dr. Bambang Panca Syahputra, M.Hum",
+     "status": "",
+     "jenis": "kuliah",
+     "mulai": "10:00",
+     "selesai": "11:00"
+    },
+    {
+     "judul": "Health Management & Profesionalism: Health financing & health Insurance",
+     "dosen": "dr. Ratih Y, M.Med.Ed",
+     "status": "",
+     "jenis": "kuliah",
+     "mulai": "14:30",
+     "selesai": "15:30"
+    }
+   ]
   },
   {
    "tanggal": "2026-12-31",
@@ -1388,13 +1480,58 @@
   {
    "tanggal": "2027-01-01",
    "hari": "Jumat",
-   "catatan": "",
+   "catatan": "Libur Tahun Baru",
    "forum": [],
    "sesi": []
   },
   {
    "tanggal": "2027-01-02",
    "hari": "Sabtu",
+   "catatan": "",
+   "forum": [],
+   "sesi": []
+  },
+  {
+   "tanggal": "2027-01-04",
+   "hari": "Senin",
+   "catatan": "",
+   "forum": [],
+   "sesi": []
+  },
+  {
+   "tanggal": "2027-01-05",
+   "hari": "Selasa",
+   "catatan": "",
+   "forum": [],
+   "sesi": []
+  },
+  {
+   "tanggal": "2027-01-06",
+   "hari": "Rabu",
+   "catatan": "",
+   "forum": [],
+   "sesi": [
+    {
+     "judul": "Advance TOEFL",
+     "dosen": "Dr. Bambang Panca Syahputra, M.Hum",
+     "status": "",
+     "jenis": "kuliah",
+     "mulai": "10:00",
+     "selesai": "11:00"
+    },
+    {
+     "judul": "Health Management & Profesionalism: Health financing & health Insurance",
+     "dosen": "dr. Ratih Y, M.Med.Ed",
+     "status": "",
+     "jenis": "kuliah",
+     "mulai": "14:30",
+     "selesai": "15:30"
+    }
+   ]
+  },
+  {
+   "tanggal": "2027-01-07",
+   "hari": "Kamis",
    "catatan": "",
    "forum": [],
    "sesi": []
